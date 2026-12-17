@@ -1,6 +1,6 @@
 {
 	"name": "infostacker-note-publish",
-	"version": "1.1.4",
+	"version": "1.1.6",
 	"description": "Easily share your notes, images and attachments publicly using private links",
 	"main": "main.js",
 	"scripts": {
@@ -13,8 +13,8 @@
 	"license": "MIT",
 	"devDependencies": {
 		"@types/node": "^26.1.0",
-		"@typescript-eslint/eslint-plugin": "^8.62.1",
-		"@typescript-eslint/parser": "^8.62.1",
+		"@typescript-eslint/eslint-plugin": "^8.76.0",
+		"@typescript-eslint/parser": "^8.76.0",
 		"builtin-modules": "^5.3.0",
 		"esbuild": "^0.28.1",
 		"obsidian": "1.13.1",
