@@ -50,3 +50,27 @@ export class PublishedPostsModal extends Modal {
 		this.contentEl.empty();
 	}
 }
+
+export class ReviewUpdateModal extends Modal {
+	constructor(app: App, private url: string, private replace: () => void) {
+		super(app);
+	}
+
+	onOpen() {
+		this.titleEl.setText(getText('review.title'));
+		this.contentEl.createEl('p', { text: getText('review.description') });
+		this.contentEl.createEl('a', {
+			text: getText('review.view'),
+			href: this.url,
+			attr: { target: '_blank', rel: 'noopener noreferrer' },
+		});
+		const buttons = this.contentEl.createDiv('modal-button-container');
+		buttons.createEl('button', { text: getText('review.cancel') })
+			.addEventListener('click', () => this.close());
+		buttons.createEl('button', { text: getText('review.replace'), cls: 'mod-warning' })
+			.addEventListener('click', () => {
+				this.close();
+				this.replace();
+			});
+	}
+}
